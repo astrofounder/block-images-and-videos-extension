@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Image & Video Blocker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Image & Video Blocker</h1>
+    
+    <div class="toggle-section">
+      <div class="toggle-item">
+        <label class="switch">
+          <input type="checkbox" id="blockImages">
+          <span class="slider"></span>
+        </label>
+        <span class="toggle-label">Block Images</span>
+      </div>
+      
+      <div class="toggle-item">
+        <label class="switch">
+          <input type="checkbox" id="blockVideos">
+          <span class="slider"></span>
+        </label>
+        <span class="toggle-label">Block Videos</span>
+      </div>
+    </div>
+    
+    <div class="section">
+      <h3>Whitelist</h3>
+      <div class="input-group">
+        <input type="text" id="whitelistInput" placeholder="Enter domain to whitelist">
+        <button id="addWhitelist">Add</button>
+      </div>
+      <div id="whitelistList" class="list"></div>
+    </div>
+    
+    <div class="section">
+      <button id="refreshPage" class="refresh-btn">Refresh Current Page</button>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
